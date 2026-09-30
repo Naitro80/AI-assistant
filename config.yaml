@@ -1,10 +1,10 @@
 # Jarvis Assistant configuration
 
-hotkey: "right ctrl"        # global push-to-talk key (see `keyboard` library key names)
+hotkey: "right ctrl" 
 
 ai:
-  provider: claude          # claude | openai
-  model: claude-sonnet-4-6  # model id passed to the provider SDK
+  provider: claude         
+  model: claude-sonnet-4-6 
   system_prompt: >
     You are a calm, intelligent, concise personal computer assistant.
     Speak naturally, like a capable colleague, not like a chatbot.
@@ -12,13 +12,13 @@ ai:
     and conversational, since they will be spoken aloud.
 
 stt:
-  provider: whisper_api     # whisper_api (OpenAI Whisper API)
+  provider: whisper_api    
   language: en
 
 tts:
-  provider: openai          # openai | system
-  voice: alloy               # used by openai provider
-  rate: 190                  # used by system (pyttsx3) provider, words/min
+  provider: openai        
+  voice: alloy              
+  rate: 190                 
 
 audio:
   input_device: default
@@ -26,4 +26,4 @@ audio:
   sample_rate: 16000
 
 session:
-  max_history_turns: 12      # conversation memory within a running session
+  max_history_turns: 12    
